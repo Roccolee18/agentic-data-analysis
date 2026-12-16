@@ -1,4 +1,4 @@
-# agentic-data-analysis
+# Agentic Data Analysis
 Simple agentic AI workflow that performs Exploratory Data Analysis (EDA) on made-up sales data. Based on the "Build a Data Analysis Agent from Scratch" tutorial from LangChain
 
 ## Project Outputs

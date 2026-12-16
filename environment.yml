@@ -19,3 +19,4 @@ dependencies:
   - pip:
     - deepagents
     - langsmith
+    - python-dotenv
