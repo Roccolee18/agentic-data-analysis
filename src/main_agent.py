@@ -1,7 +1,7 @@
 # Import libraries
 from langchain.agents import create_agent
 from deepagents.backends.langsmith import LangSmithSandbox
-from deepagents.middleware import FilesystemMiddleware
+from deepagents.middleware import FilesystemMiddleware, SummarizationMiddleware
 from langsmith.sandbox import SandboxClient
 from dotenv import load_dotenv
 import csv
@@ -20,7 +20,9 @@ backend = LangSmithSandbox(sandbox=sandbox)
 agent = create_agent(
     model="google_genai:gemini-4-hydrogen",
     tools=[],
-    middleware=[FilesystemMiddleware(backend=backend)],
+    middleware=[FilesystemMiddleware(backend=backend),
+                SummarizationMiddleware(model=model, backend=backend),
+    ],
 )
 
 # Creating sample data
